@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.2",
-  "notesEs": "Botones mejorados con gradiente limpio, selector de sonido y chips de Mezcla más limpios, palabras recalibradas en Juegos y Series, selector de idioma (Auto/ES/EN) y opción para volver a ver el tutorial en Ajustes.",
-  "notesEn": "Cleaner gradient buttons, simplified sound selector and Mix chips, recalibrated Games and TV Series word difficulties, language switcher (Auto/ES/EN), and a Watch Tutorial option in Settings.",
+  "versionCode": 8,
+  "versionName": "1.5.0",
+  "notesEs": "Nueva categoría Objetos (100 palabras del día a día), más de 65 palabras familiares nuevas en Acciones, Comida, Música, Animados y Películas, y dificultad Fácil recalibrada en Mundo, Música y Películas para que grandes y pequeños disfruten por igual.",
+  "notesEn": "New Objects category (100 everyday items), over 65 new family-friendly words across Actions, Food, Music, Cartoons & Movies, and recalibrated Easy difficulty in World, Music, and Movies for all ages.",
   "apkUrl": "https://github.com/robertbetancourt/Mimik-Releases/raw/main/releases/Mimik-arm64.apk"
 }
