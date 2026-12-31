@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.1",
-  "notesEs": "Mezcla mejorada: ahora puedes elegir qué categorías incluir (con preset Familiar), la dificultad se aplica correctamente en Mezcla, se muestra la categoría de cada palabra durante el turno y la intro inicial se renovó al estilo oscuro de Mimik.",
-  "notesEn": "Improved Mix mode: choose which categories to include (with a Family preset), difficulty filtering now works properly in Mix, a subtle category badge appears during each turn, and the onboarding intro now matches Mimik's dark stage style.",
+  "versionCode": 7,
+  "versionName": "1.4.2",
+  "notesEs": "Botones mejorados con gradiente limpio, selector de sonido y chips de Mezcla más limpios, palabras recalibradas en Juegos y Series, selector de idioma (Auto/ES/EN) y opción para volver a ver el tutorial en Ajustes.",
+  "notesEn": "Cleaner gradient buttons, simplified sound selector and Mix chips, recalibrated Games and TV Series word difficulties, language switcher (Auto/ES/EN), and a Watch Tutorial option in Settings.",
   "apkUrl": "https://github.com/robertbetancourt/Mimik-Releases/raw/main/releases/Mimik-arm64.apk"
 }
