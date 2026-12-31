@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.0",
-  "notesEs": "Nueva categoría Objetos (100 palabras del día a día), más de 65 palabras familiares nuevas en Acciones, Comida, Música, Animados y Películas, y dificultad Fácil recalibrada en Mundo, Música y Películas para que grandes y pequeños disfruten por igual.",
-  "notesEn": "New Objects category (100 everyday items), over 65 new family-friendly words across Actions, Food, Music, Cartoons & Movies, and recalibrated Easy difficulty in World, Music, and Movies for all ages.",
+  "versionCode": 9,
+  "versionName": "1.5.1",
+  "notesEs": "Grid de categorías equilibrado (la última tarjeta ahora ocupa todo el ancho en formato horizontal sin dejar huecos), títulos largos ajustados para no cortarse y refuerzo de palabras fáciles en Deportes, Profesiones y Series.",
+  "notesEn": "Balanced category grid (trailing lone category now spans full width as a horizontal banner with no empty gap), auto-fit card titles so long names never truncate, and expanded Easy word pools in Sports, Jobs, and TV Series.",
   "apkUrl": "https://github.com/robertbetancourt/Mimik-Releases/raw/main/releases/Mimik-arm64.apk"
 }
