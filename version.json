@@ -1,0 +1,7 @@
+{
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "notesEs": "Sistema de notificaciones de actualización integrado (con comprobación manual en Ajustes), mejoras de seguridad HTTPS y corrección en la calibración inicial del sensor de inclinación.",
+  "notesEn": "Built-in in-app update notifications (with manual check in Settings), stricter HTTPS-only link handling, and an initial neutral tilt calibration fix.",
+  "apkUrl": "https://github.com/robertbetancourt/Mimik-Releases/raw/main/releases/Mimik-arm64.apk"
+}
