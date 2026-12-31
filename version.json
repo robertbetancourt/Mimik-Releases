@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "notesEs": "Sistema de notificaciones de actualización integrado (con comprobación manual en Ajustes), mejoras de seguridad HTTPS y corrección en la calibración inicial del sensor de inclinación.",
-  "notesEn": "Built-in in-app update notifications (with manual check in Settings), stricter HTTPS-only link handling, and an initial neutral tilt calibration fix.",
+  "versionCode": 6,
+  "versionName": "1.4.1",
+  "notesEs": "Mezcla mejorada: ahora puedes elegir qué categorías incluir (con preset Familiar), la dificultad se aplica correctamente en Mezcla, se muestra la categoría de cada palabra durante el turno y la intro inicial se renovó al estilo oscuro de Mimik.",
+  "notesEn": "Improved Mix mode: choose which categories to include (with a Family preset), difficulty filtering now works properly in Mix, a subtle category badge appears during each turn, and the onboarding intro now matches Mimik's dark stage style.",
   "apkUrl": "https://github.com/robertbetancourt/Mimik-Releases/raw/main/releases/Mimik-arm64.apk"
 }
