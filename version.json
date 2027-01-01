@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6.0",
-  "notesEs": "Nueva música ambiental del menú (Groove) que se pausa al empezar el turno, selector de canción del turno en Ajustes (Clásico, Blitz y Quiz Show con vista previa) y nueva opción para pausar el reloj mientras vuelves a poner el teléfono derecho.",
-  "notesEn": "New menu background music (Groove) that pauses automatically during gameplay, selectable turn music in Settings (Classic, Blitz, and Quiz Show with preview), and a new option to pause the timer while recentering the phone.",
+  "versionCode": 11,
+  "versionName": "1.6.1",
+  "notesEs": "Corrección de audio: ya no se superponen canciones al cambiar de música en Ajustes ni al salir de la pantalla, y la música del menú se pausa y reanuda limpiamente.",
+  "notesEn": "Audio fix: preview tracks no longer overlap when switching songs in Settings or leaving the screen, and menu music now pauses and resumes cleanly.",
   "apkUrl": "https://github.com/robertbetancourt/Mimik-Releases/raw/main/releases/Mimik-arm64.apk"
 }
