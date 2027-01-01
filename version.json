@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.5.1",
-  "notesEs": "Grid de categorías equilibrado (la última tarjeta ahora ocupa todo el ancho en formato horizontal sin dejar huecos), títulos largos ajustados para no cortarse y refuerzo de palabras fáciles en Deportes, Profesiones y Series.",
-  "notesEn": "Balanced category grid (trailing lone category now spans full width as a horizontal banner with no empty gap), auto-fit card titles so long names never truncate, and expanded Easy word pools in Sports, Jobs, and TV Series.",
+  "versionCode": 10,
+  "versionName": "1.6.0",
+  "notesEs": "Nueva música ambiental del menú (Groove) que se pausa al empezar el turno, selector de canción del turno en Ajustes (Clásico, Blitz y Quiz Show con vista previa) y nueva opción para pausar el reloj mientras vuelves a poner el teléfono derecho.",
+  "notesEn": "New menu background music (Groove) that pauses automatically during gameplay, selectable turn music in Settings (Classic, Blitz, and Quiz Show with preview), and a new option to pause the timer while recentering the phone.",
   "apkUrl": "https://github.com/robertbetancourt/Mimik-Releases/raw/main/releases/Mimik-arm64.apk"
 }
